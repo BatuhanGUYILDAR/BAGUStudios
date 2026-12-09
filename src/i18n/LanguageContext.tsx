@@ -200,13 +200,13 @@ export const translations: Record<Language, AppCopy> = {
       cards: [
         {
           label: 'Email',
-          value: 'bthn.gyldr01@gmail.com',
-          href: 'mailto:bthn.gyldr01@gmail.com',
+          value: 'bagustudios@gmail.com',
+          href: 'mailto:bagustudios@gmail.com',
         },
         {
           label: 'LinkedIn',
-          value: 'linkedin.com/in/batuhan-güyildar-5bb444394',
-          href: 'https://www.linkedin.com/in/batuhan-güyildar-5bb444394/',
+          value: 'linkedin.com/in/batuhan-guyildar-371473455',
+          href: 'https://www.linkedin.com/in/batuhan-guyildar-371473455/',
         },
         {
           label: 'Marketplace',
@@ -352,13 +352,13 @@ export const translations: Record<Language, AppCopy> = {
       cards: [
         {
           label: 'E-posta',
-          value: 'bthn.gyldr01@gmail.com',
-          href: 'mailto:bthn.gyldr01@gmail.com',
+          value: 'bagustudios@gmail.com',
+          href: 'mailto:bagustudios@gmail.com',
         },
         {
           label: 'LinkedIn',
-          value: 'linkedin.com/in/batuhan-güyildar-5bb444394',
-          href: 'https://www.linkedin.com/in/batuhan-güyildar-5bb444394/',
+          value: 'linkedin.com/in/batuhan-guyildar-371473455',
+          href: 'https://www.linkedin.com/in/batuhan-guyildar-371473455/',
         },
         {
           label: 'Marketplace',
